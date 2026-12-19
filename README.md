@@ -1,4 +1,4 @@
-# Hi, I'm Muraeanone 👋
+# Hi, I'm Murad Reshid 👋
 
 **Full-Stack Web Developer • Systems Builder • Addis Ababa, Ethiopia**
 
